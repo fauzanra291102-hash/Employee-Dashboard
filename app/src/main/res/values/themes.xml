@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.NobbyDashboard" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.NobbyDashboard.WebView" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#1E1E1E</item>
+        <item name="colorPrimaryDark">#000000</item>
+        <item name="colorAccent">#FFFFFF</item>
+    </style>
+
+</resources>
